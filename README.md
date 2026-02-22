@@ -2,7 +2,7 @@
 
 ## 中文說明
 
-這支程式是給 **上銀（HIWIN）機械手臂** 使用的控制工具，使用 **Processing** 軟體執行。
+這支程式是給 **上銀（HIWIN）機械手臂**RA610 使用的控制工具，使用 **Processing** 軟體執行。
 
 主要用途：
 
@@ -25,7 +25,7 @@
 
 ## English Description
 
-This program is a control tool for **HIWIN robotic arms**, and it is designed to run with **Processing**.
+This program is a control tool for **HIWIN robotic arms**,RA610 and it is designed to run with **Processing**.
 
 Main purposes:
 
