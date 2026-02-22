@@ -1,0 +1,221 @@
+{
+  "groups": [
+    {
+      "name": "default",
+      "data": {
+        "J1": {
+          "angles": "12,11,LH",
+          "mappingData": {
+            "PL": -90,
+            "PR": 90,
+            "AL": -110,
+            "AR": 110,
+            "PHL": -90,
+            "PHR": 90,
+            "AHL": -110,
+            "AHR": 110
+          },
+          "is3D": true,
+          "isMirror": false
+        },
+        "J2": {
+          "angles": "12,24,DV",
+          "mappingData": {
+            "PL": 0,
+            "PR": 60,
+            "AL": -50,
+            "AR": 0,
+            "PHL": 0,
+            "PHR": 60,
+            "AHL": -50,
+            "AHR": 0
+          },
+          "is3D": true,
+          "isMirror": false
+        },
+        "J3": {
+          "angles": "24,12,14",
+          "mappingData": {
+            "PL": 0,
+            "PR": 180,
+            "AL": -80,
+            "AR": 90,
+            "PHL": 0,
+            "PHR": 180,
+            "AHL": -80,
+            "AHR": 90
+          },
+          "is3D": false,
+          "isMirror": true
+        },
+        "J4": {
+          "angles": "12,14,16",
+          "mappingData": {
+            "PL": 0,
+            "PR": 0,
+            "AL": 0,
+            "AR": 0,
+            "PHL": 0,
+            "PHR": 0,
+            "AHL": 0,
+            "AHR": 0
+          },
+          "is3D": false,
+          "isMirror": false
+        },
+        "J5": {
+          "angles": "14,16,20",
+          "mappingData": {
+            "PL": 90,
+            "PR": 180,
+            "AL": -90,
+            "AR": 0,
+            "PHL": 90,
+            "PHR": 180,
+            "AHL": -90,
+            "AHR": 0
+          },
+          "is3D": false,
+          "isMirror": false
+        },
+        "J6": {
+          "angles": "22,16,20",
+          "mappingData": {
+            "PL": 0,
+            "PR": 0,
+            "AL": 0,
+            "AR": 0,
+            "PHL": 0,
+            "PHR": 0,
+            "AHL": 0,
+            "AHR": 0
+          },
+          "is3D": false,
+          "isMirror": false
+        }
+      }
+    }
+  ],
+  "jointsData": [
+    {
+      "time": 0,
+      "group": "default",
+      "angles": {
+        "J1": 0,
+        "J2": 80,
+        "J3": -84,
+        "J4": 0,
+        "J5": 0,
+        "J6": 0
+      }
+    },
+    {
+      "time": 5,
+      "group": "default",
+      "angles": {
+        "J1": 0,
+        "J2": -90,
+        "J3": 90,
+        "J4": 0,
+        "J5": 0,
+        "J6": 0
+      }
+    },
+    {
+      "time": 10,
+      "group": "default",
+      "angles": {
+        "J1": 0,
+        "J2": -90,
+        "J3": 90,
+        "J4": 0,
+        "J5": 0,
+        "J6": 0
+      }
+    },
+    {
+      "time": 15,
+      "group": "default",
+      "angles": {
+        "J1": 0,
+        "J2": -40,
+        "J3": 10,
+        "J4": 0,
+        "J5": 29,
+        "J6": 0
+      }
+    },
+    {
+      "time": 20,
+      "group": "default",
+      "angles": {
+        "J1": -170,
+        "J2": -40,
+        "J3": 10,
+        "J4": 0,
+        "J5": 29,
+        "J6": 0
+      }
+    },
+    {
+      "time": 25,
+      "group": "default",
+      "angles": {
+        "J1": 0,
+        "J2": -40,
+        "J3": 10,
+        "J4": 0,
+        "J5": 29,
+        "J6": 0
+      }
+    },
+    {
+      "time": 30,
+      "group": "default",
+      "angles": {
+        "J1": 170,
+        "J2": -40,
+        "J3": 10,
+        "J4": 0,
+        "J5": 29,
+        "J6": 0
+      }
+    },
+    {
+      "time": 35,
+      "group": "default",
+      "angles": {
+        "J1": 0,
+        "J2": -40,
+        "J3": 10,
+        "J4": 0,
+        "J5": 29,
+        "J6": 0
+      }
+    },
+    {
+      "time": 37,
+      "group": "default",
+      "angles": {
+        "J1": 0,
+        "J2": -40,
+        "J3": 10,
+        "J4": 0,
+        "J5": 29,
+        "J6": 0
+      }
+    },
+    {
+      "time": 40,
+      "group": "default",
+      "angles": {
+        "J1": 0,
+        "J2": 74.9,
+        "J3": -44.3,
+        "J4": 0,
+        "J5": -50.9,
+        "J6": 0
+      }
+    }
+  ]
+}

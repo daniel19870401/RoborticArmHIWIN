@@ -1,0 +1,15 @@
+.DS_Store
+
+# Processing / build outputs
+.build/
+.export-*/
+.jpackage/
+.jpackage-*/
+
+# Java / packaging leftovers
+*.class
+*.jar
+hs_err_pid*
+.gradle/
+out/
+
