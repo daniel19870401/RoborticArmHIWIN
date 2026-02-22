@@ -25,7 +25,7 @@
 
 ## English Description
 
-This program is a control tool for **HIWIN robotic arms**,RA610 and it is designed to run with **Processing**.
+This program is a control tool for **HIWIN robotic arms**RA610, and it is designed to run with **Processing**.
 
 Main purposes:
 
